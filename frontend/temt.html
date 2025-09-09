@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Portfolio</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #16a085;
+            --secondary: #2c3e50;
+            --accent: #f9e79f;
+            --bg: #f4f9f4;
+            --card-bg: #fff;
+            --shadow: 0 4px 24px rgba(44,62,80,0.07);
+        }
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background: var(--bg);
+            color: var(--secondary);
+        }
+        header {
+            background: var(--primary);
+            color: #fff;
+            padding: 2rem 0 1.5rem 0;
+            text-align: center;
+            box-shadow: var(--shadow);
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1.2rem;
+            font-weight: 400;
+        }
+        nav {
+            margin-top: 1.5rem;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: var(--accent);
+        }
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .section-title {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+            border-left: 4px solid var(--primary);
+            padding-left: 0.5rem;
+        }
+        .about {
+            background: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: var(--shadow);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+        .about img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--primary);
+        }
+        .about-text {
+            flex: 1;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 1.5rem;
+        }
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            padding: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .project-card:hover {
+            transform: translateY(-6px) scale(1.03);
+            box-shadow: 0 8px 32px rgba(22,160,133,0.15);
+        }
+        .project-title {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+        .project-desc {
+            font-size: 1rem;
+            color: #444;
+            margin-bottom: 1rem;
+            flex: 1;
+        }
+        .project-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        .project-link:hover {
+            color: #145a32;
+        }
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.7rem;
+            margin-top: 1rem;
+        }
+        .skill {
+            background: var(--primary);
+            color: #fff;
+            border-radius: 20px;
+            padding: 0.4rem 1rem;
+            font-size: 0.95rem;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(22,160,133,0.07);
+        }
+        footer {
+            text-align: center;
+            padding: 2rem 0 1rem 0;
+            color: #888;
+            font-size: 1rem;
+            background: #f9e79f;
+            margin-top: 3rem;
+        }
+        @media (max-width: 600px) {
+            .about {
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+            .about img {
+                margin-bottom: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>vishal s</h1>
+        <p>Frontend Developer &amp; UI Designer</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    <div class="container">
+        <section id="about" class="about">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Profile Photo">
+            <div class="about-text">
+                <h2 class="section-title">About Me</h2>
+                <p>
+                    Hi! I'm Alex, a passionate frontend developer with a love for clean design and interactive web experiences. I enjoy building responsive, accessible, and visually appealing websites using modern technologies.
+                </p>
+            </div>
+        </section>
+        <section id="projects">
+            <h2 class="section-title">Projects</h2>
+            <div class="projects">
+                <div class="project-card">
+                    <div>
+                        <div class="project-title">Portfolio Website</div>
+                        <div class="project-desc">A personal portfolio to showcase my work, built with HTML, CSS, and JavaScript.</div>
+                    </div>
+                    <a class="project-link" href="#" target="_blank">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <div class="project-title">Task Manager App</div>
+                        <div class="project-desc">A simple and intuitive task manager with drag-and-drop features and local storage support.</div>
+                    </div>
+                    <a class="project-link" href="#" target="_blank">View Project</a>
+                </div>
+                <div class="project-card">
+                    <div>
+                        <div class="project-title">E-commerce UI</div>
+                        <div class="project-desc">A modern e-commerce user interface prototype with product cards and shopping cart functionality.</div>
+                    </div>
+                    <a class="project-link" href="#" target="_blank">View Project</a>
+                </div>
+            </div>
+        </section>
+        <section id="skills">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills">
+                <span class="skill">HTML5</span>
+                <span class="skill">CSS3</span>
+                <span class="skill">JavaScript</span>
+                <span class="skill">React</span>
+                <span class="skill">Sass</span>
+                <span class="skill">Figma</span>
+                <span class="skill">Git</span>
+                <span class="skill">Responsive Design</span>
+            </div>
+        </section>
+        <section id="contact" style="margin-top:2rem;">
+            <h2 class="section-title">Contact</h2>
+            <p>
+                Email: <a href="mailto:alex.smith@email.com" style="color:var(--primary);text-decoration:none;">alex.smith@email.com</a>
+            </p>
+            <p>
+                LinkedIn: <a href="#" style="color:var(--primary);text-decoration:none;">linkedin.com/in/alexsmith</a>
+            </p>
+        </section>
+    </div>
+    <footer>
+        &copy; 2024 Alex Smith. All rights reserved.
+    </footer>
+</body>
+</html>
