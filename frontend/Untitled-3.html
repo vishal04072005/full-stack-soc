@@ -1,0 +1,135 @@
+<html>
+    <head>
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" href="grid.css">
+        <style>
+            body {
+                background: linear-gradient(120deg, #cac9c3 0%, #dce3cf 100%);
+                font-family: 'Segoe UI', Arial, sans-serif;
+            }
+            .container {
+                max-width: 600px;
+                margin: 40px auto;
+                background: #f9f6ef;
+                border-radius: 15px;
+                box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+                padding: 2rem 2.5rem;
+                border: 2px solid #2c3e50;
+            }
+            h2 {
+                text-align: center;
+                color: #2c3e50;
+                margin-bottom: 1.5rem;
+                letter-spacing: 2px;
+            }
+            .reg-form {
+                display: grid;
+                grid-template-columns: 1fr 2fr;
+                gap: 1rem 1.5rem;
+            }
+            .reg-form label {
+                align-self: center;
+                color: #51568b;
+                font-weight: bold;
+            }
+            .reg-form input[type="text"],
+            .reg-form input[type="email"],
+            .reg-form input[type="number"],
+            .reg-form textarea {
+                padding: 0.5rem;
+                border: 1.5px solid #9f8f9d;
+                border-radius: 6px;
+                background: #e3f2fd;
+                color: #263238;
+                font-size: 1rem;
+                transition: border 0.2s;
+            }
+            .reg-form input[type="text"]:focus,
+            .reg-form input[type="email"]:focus,
+            .reg-form input[type="number"]:focus,
+            .reg-form textarea:focus {
+                border: 1.5px solid #bba7a1;
+                background: #fffde7;
+                outline: none;
+            }
+            .reg-form textarea {
+                resize: vertical;
+                min-height: 60px;
+                max-height: 150px;
+            }
+            .reg-form input[type="radio"] {
+                margin-right: 1rem;
+                accent-color: #111111;
+            }
+            .reg-form .gender-options {
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+            }
+            .reg-form button {
+                grid-column: span 2;
+                padding: 1rem;
+                background: #1f252c;
+                color: #fff;
+                border: none;
+                border-radius: 20px;
+                font-size: 1rem;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background 0.2s, box-shadow 0.2s;
+                box-shadow: 0 2px 8px rgba(16, 22, 28, 0.08);
+            }
+            .reg-form button:hover {
+                background: #4f413d;
+                color: #fffde7;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h2>Student Registration Form</h2>
+            <form class="reg-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" min="1" max="120" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="usn">USN</label>
+                <input type="text" id="usn" name="usn" required>
+
+                <label for="aadhaar">Aadhaar Number</label>
+                <input type="text" id="aadhaar" name="aadhaar" maxlength="12" pattern="\d{12}" required>
+
+                <label for="percentage">Percentage</label>
+                <input type="number" id="percentage" name="percentage" min="0" max="100" step="0.01" required>
+
+                <label for="income">Income certificate no</label>
+                <input type="number" id="income" name="income" min="0" required>
+
+                <label for="castecert">Caste Certificate No</label>
+                <input type="text" id="castecert" name="castecert" required>
+
+                <label>Gender</label>
+                <div class="gender-options">
+                    <input type="radio" id="male" name="gender" value="Male" required>
+                    <label for="male" style="font-weight:normal; color:#02060a;">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female" style="font-weight:normal; color:#0f0f0f;">Female</label>
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other" style="font-weight:normal; color:#000000;">Other</label>
+                </div>
+
+                <label for="phone">Phone</label>
+                <input type="text" id="phone" name="phone" required>
+
+                <label for="address">Address</label>
+                <textarea id="address" name="address" required placeholder="Enter your address"></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </body>

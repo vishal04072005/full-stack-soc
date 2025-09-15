@@ -1,0 +1,39 @@
+body {
+    font-family: Arial,sans-serif;
+    text-align: center;
+    padding: 20px;
+    background-color:#c6e2e4
+}
+
+h1 {
+    color: #333;
+
+}
+section {
+    background: rgb(43, 45, 58);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 400px;
+    box-shodow: 0 2px 6px rgba(0,0,0,0,1);
+
+}
+input,button {
+    padding: 10px;
+    margin: 5px;
+    font-size: 16px;
+
+}
+button {
+    background: #152f87;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background: #3b8ee6;
+}
+#findbook {
+    margin-top: 20px;
+    }

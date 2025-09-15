@@ -1,0 +1,110 @@
+<html>
+    <head>
+        <title>grid</title>
+        <link rel="stylesheet" href="grid.css">
+        <style>
+        .temp{
+            border: 2rem solid black;
+            width: 40%;
+            margin-left:35%;
+            padding:10rem;
+            background-color: lightgrey;
+        }
+        .form{
+            display:grid;
+            grid-template-columns: 1fr 2fr;
+            grid-gap: 1rem;
+        }
+        button{
+            grid-column:span 2;
+        }
+        </style>
+        </head>
+        <body>
+            <nav>
+           
+        </nav>
+        <div class="temp">
+        <form class="form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+            
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" min="1" max="120">
+            
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            
+            <label for="usn">USN</label>
+            <input type="text" id="usn" name="usn" placeholder="USN">
+            
+            <label for="aadhaar">Aadhaar Number</label>
+            <input type="text" id="aadhaar" name="aadhaar" maxlength="12" pattern="\d{12}" placeholder="12-digit Aadhaar">
+            
+            <label for="percentage">Percentage</label>
+            <input type="number" id="percentage" name="percentage" min="0" max="100" step="0.01" placeholder="Percentage">
+            
+            <label for="income">Income</label>
+            <input type="number" id="income" name="income" min="0" placeholder="Annual Income">
+            
+            <label for="castecert">Caste Certificate No.</label>
+            <input type="text" id="castecert" name="castecert" placeholder="Certificate Number">
+            
+            <label for="gender">Gender</label>
+            <div>
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male" style="display:inline;">Male</label>
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female" style="display:inline;">Female</label>
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other" style="display:inline;">Other</label>
+            </div>
+            
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" name="phone" placeholder="Phone">
+            
+            <button type="submit" value="Submit" >Submit</button>
+        </form>
+        </div>
+        <table>
+            <tr>
+                <td>Name</td>
+                <td><input type="text" id="n" name="n"></td>
+            </tr>
+            <tr>
+                <td>Age</td>
+                <td><input type="number" id="a" name="a"></td>
+            </tr>
+            <tr>
+                <td>Email</td>
+                <td><input type="email" id="e" name="e"></td>
+            </tr>
+            <tr>
+                <td>USN</td>
+                <td><input type="text" id="u" name="u"></td>
+            </tr>
+            <tr>
+                <td>Aadhaar Number</td>
+                <td><input type="text" id="aad" name="aad"></td>
+            </tr>
+            <tr>
+                <td>Percentage</td>
+                <td><input type="number" id="per" name="per"></td>
+            </tr>
+            <tr>
+                <td>Income</td>
+                <td><input type="number" id="inc" name="inc"></td>
+            </tr>
+            <tr>
+                <td>Caste Certificate No.</td>
+                <td><input type="text" id="ccn" name="ccn"></td>
+            </tr>
+            <tr>
+                <td>Phone</td>
+                <td><input type="text" id="p" name="p"></td>        
+            </tr>  
+            <tr align="center">
+                <td colspan="2"><input type="submit" value="Submit" ></td>
+            </tr>
+        </table>
+    </body>

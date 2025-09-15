@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>IRCTC Home - Practice Front Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+        }
+        .navbar {
+            background: #003366;
+            color: #fff;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .navbar .logo {
+            font-size: 1.7rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+        .navbar .nav-links a {
+            color: #fff;
+            text-decoration: none;
+            margin-left: 2rem;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+        .navbar .nav-links a:hover {
+            color: #ffcc00;
+        }
+        .hero {
+            background: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+            min-height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            text-shadow: 0 2px 8px #003366;
+        }
+        .hero-content {
+            background: rgba(0, 51, 102, 0.7);
+            padding: 2rem 3rem;
+            border-radius: 16px;
+            text-align: center;
+        }
+        .hero-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            letter-spacing: 2px;
+        }
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+        .quick-links {
+            display: flex;
+            justify-content: center;
+            gap: 2.5rem;
+            margin: 2.5rem 0 1.5rem 0;
+        }
+        .quick-link {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 1.5rem 2rem;
+            text-align: center;
+            transition: box-shadow 0.2s, transform 0.2s;
+            width: 180px;
+        }
+        .quick-link:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+            transform: translateY(-5px);
+        }
+        .quick-link a {
+            text-decoration: none;
+            color: #003366;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .info-section {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+            padding: 2rem 2.5rem;
+        }
+        .info-section h2 {
+            color: #003366;
+            margin-bottom: 1rem;
+        }
+        .footer {
+            text-align: center;
+            color: #003366;
+            margin: 2rem 0 1rem 0;
+            font-size: 0.95rem;
+        }
+        @media (max-width: 800px) {
+            .quick-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 1.5rem;
+            }
+            .info-section {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">IRCTC</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Book Ticket</a>
+            <a href="#">PNR Status</a>
+            <a href="#">Login</a>
+            <a href="#">Contact</a>
+        </div>
+    </div>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>Welcome to IRCTC</h1>
+            <p>Your one-stop portal for booking train tickets, checking PNR status, and more.<br>
+            Experience the convenience of Indian Railways online services.</p>
+        </div>
+    </div>
+    <div class="quick-links">
+        <div class="quick-link">
+            <a href="#">Book Ticket</a>
+        </div>
+        <div class="quick-link">
+            <a href="#">PNR Status</a>
+        </div>
+        <div class="quick-link">
+            <a href="#">Train Schedule</a>
+        </div>
+        <div class="quick-link">
+            <a href="#">Login</a>
+        </div>
+    </div>
+    <div class="info-section">
+        <h2>Why Use IRCTC?</h2>
+        <ul>
+            <li>Book train tickets online easily and securely.</li>
+            <li>Check your PNR status and train schedules anytime.</li>
+            <li>Access special quotas like Tatkal, Ladies, and Senior Citizen.</li>
+            <li>24x7 customer support and user-friendly interface.</li>
+        </ul>
+    </div>
+    <div class="footer">
+        &copy; 2025 Fake IRCTC. For practice use only.
+    </div>
+</body>

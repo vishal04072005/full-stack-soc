@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple jQuery Practice Form</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+  <h2>Hello jQuery</h2>
+  <h3>Just for practice</h3>
+  
+  <input type="text" id="nameInput" placeholder="Enter your name">
+  <button id="showBtn">Show Name</button>
+  <p id="display"></p>
+  
+  <ul id="myList">
+    <li>Sample Item</li>
+  </ul>
+  <button id="addItem">Add Item</button>
+  <button id="removeItem">Remove Last</button>
+  <button id="addf">Add Item first</button>
+  <script>
+    $(function() {
+      // Show name on button click
+      $("#showBtn").click(function() {
+        let name = $("#nameInput").val();
+        if (name) {
+          $("#display").text("Hello, " + name + "!");
+        } else {
+          $("#display").text("Please enter your name.");
+        }
+      });
+
+      // Add item to list
+      $("#addItem").click(function() {
+        $("#myList").append("<li>New List Item</li>");
+      });
+
+      // Remove last item from list
+      $("#removeItem").click(function() {
+        $("#myList li:last").remove();
+      });
+    });
+  </script>
+</body>
+</html>

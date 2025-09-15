@@ -1,0 +1,149 @@
+
+<!-- saved from url=(0046)http://127.0.0.1:5500/frontend/Untitled-3.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <title>Student Registration Form</title>
+        <link rel="stylesheet" href="./Student Registration Form_files/grid.css">
+        <style>
+            body {
+                background: linear-gradient(120deg, #f6d365 0%, #dce3cf 100%);
+                font-family: Arial, sans-serif;
+            }
+            .container {
+                max-width: 600px;
+                margin: 40px auto;
+                background: #fff;
+                border-radius: 15px;
+                box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+                padding: 2rem 2.5rem;
+            }
+            h2 {
+                text-align: center;
+                color: #3a3a3a;
+                margin-bottom: 1.5rem;
+            }
+            .reg-form {
+                display: grid;
+                grid-template-columns: 1fr 2fr;
+                gap: 1rem 1.5rem;
+            }
+            .reg-form label {
+                align-self: center;
+                color: #a39fa8;
+                font-weight: bold;
+            }
+            .reg-form input[type="text"],
+            .reg-form input[type="email"],
+            .reg-form input[type="number"] {
+                padding: 0.5rem;
+                border: 1px solid #b39ddb;
+                border-radius: 6px;
+                background: #ede7f6;
+                color: #311b92;
+            }
+            .reg-form input[type="radio"] {
+                margin-right: 0.5rem;
+            }
+            .reg-form .gender-options {
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+            }
+            .reg-form button {
+                grid-column: span 2;
+                padding: 0.7rem;
+                background: #43cea2;
+                color: #fff;
+                border: none;
+                border-radius: 8px;
+                font-size: 1rem;
+                font-weight: bold;
+                cursor: pointer;
+                transition: background 0.2s;
+            }
+            .reg-form button:hover {
+                background: #185a9d;
+            }
+        </style>
+    <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</head>
+    <body>
+        <div class="container">
+            <h2>Student Registration Form</h2>
+            <form class="reg-form">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required="">
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age" min="1" max="120" required="">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required="">
+
+                <label for="usn">USN</label>
+                <input type="text" id="usn" name="usn" required="">
+
+                <label for="aadhaar">Aadhaar Number</label>
+                <input type="text" id="aadhaar" name="aadhaar" maxlength="12" pattern="\d{12}" required="">
+
+                <label for="percentage">Percentage</label>
+                <input type="number" id="percentage" name="percentage" min="0" max="100" step="0.01" required="">
+
+                <label for="income">Income</label>
+                <input type="number" id="income" name="income" min="0" required="">
+
+                <label for="castecert">Caste Certificate No.</label>
+                <input type="text" id="castecert" name="castecert" required="">
+
+                <label>Gender</label>
+                <div class="gender-options">
+                    <input type="radio" id="male" name="gender" value="Male" required="">
+                    <label for="male" style="font-weight:normal;">Male</label>
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female" style="font-weight:normal;">Female</label>
+                    <input type="radio" id="other" name="gender" value="Other">
+                    <label for="other" style="font-weight:normal;">Other</label>
+                </div>
+
+                <label for="phone">Phone</label>
+                <input type="text" id="phone" name="phone" required="">
+
+                <button type="submit">Submit</button>
+            </form>
+        </div></body></html>
